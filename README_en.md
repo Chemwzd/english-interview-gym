@@ -81,14 +81,14 @@ Two paths — pick one: **Option A (recommended, zero install)**: download the p
 
 ### Option A (recommended, zero install): portable build
 
-**Step 1 · Download** — grab the **latest** build for your platform from the [**Releases page**](https://github.com/KumquatYZ/english-interview-gym/releases) (zip filenames include the version number):
+**Step 1 · Download** — grab the **latest** build for your platform from the [**Releases page**](https://github.com/Chemwzd/english-interview-gym/releases) (zip filenames include the version number):
 
 | Platform | File | How to open |
 |---|---|---|
-| **Windows 10 / 11** | [`EnglishInterviewGym-v0.16.4-win64.zip`](https://github.com/KumquatYZ/english-interview-gym/releases/download/v0.16.4/EnglishInterviewGym-v0.16.4-win64.zip) | Unzip → double-click `EnglishInterviewGym.exe` → a standalone **app window** opens (no console window) |
-| **macOS (Apple Silicon)** | [`EnglishInterviewGym-v0.16.4-macos.zip`](https://github.com/KumquatYZ/english-interview-gym/releases/download/v0.16.4/EnglishInterviewGym-v0.16.4-macos.zip) | Unzip → double-click 启动.command (if macOS blocks it the first time: right-click → Open) |
+| **Windows 10 / 11** | [`EnglishInterviewGym-v0.16.4-win64.zip`](https://github.com/Chemwzd/english-interview-gym/releases/download/v0.16.4/EnglishInterviewGym-v0.16.4-win64.zip) | Unzip → double-click `EnglishInterviewGym.exe` → a standalone **app window** opens (no console window) |
+| **macOS (Apple Silicon)** | [`EnglishInterviewGym-v0.16.4-macos.zip`](https://github.com/Chemwzd/english-interview-gym/releases/download/v0.16.4/EnglishInterviewGym-v0.16.4-macos.zip) | Unzip → double-click 启动.command (if macOS blocks it the first time: right-click → Open) |
 
-> 📦 Every zip **includes its version in the filename** (e.g. `…-v0.16.4-win64.zip`) so you can tell builds apart at a glance; all past versions live on the [Releases page](https://github.com/KumquatYZ/english-interview-gym/releases).
+> 📦 Every zip **includes its version in the filename** (e.g. `…-v0.16.4-win64.zip`) so you can tell builds apart at a glance; all past versions live on the [Releases page](https://github.com/Chemwzd/english-interview-gym/releases).
 
 Both are green, portable builds: no Python, no terminal. **Everything (program, API keys, practice data, logs, browser cache) lives inside the app folder** — delete the folder for a complete uninstall; nothing is written to your C: drive user directories.
 
@@ -132,7 +132,7 @@ Open the app → top-right "**⚙️ 设置 (Settings)**" → fill in two groups
 **Requirements**: macOS (Apple Silicon recommended) + Python 3.12 + `ffmpeg` (`brew install ffmpeg`) + an API key (bring your own — any OpenAI-compatible service).
 
 ```bash
-git clone https://github.com/KumquatYZ/english-interview-gym.git
+git clone https://github.com/Chemwzd/english-interview-gym.git
 cd english-interview-gym
 python3 -m venv .venv            # or with uv: uv venv .venv --python 3.12
 .venv/bin/pip install -r app/requirements.txt

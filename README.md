@@ -81,14 +81,14 @@
 
 ### 方式一（推荐，零安装）：免安装包
 
-**第 1 步 · 下载** —— 到 [**Releases 页面**](https://github.com/KumquatYZ/english-interview-gym/releases) 下载对应平台**最新版**的包（压缩包文件名带版本号，认准最新）：
+**第 1 步 · 下载** —— 到 [**Releases 页面**](https://github.com/Chemwzd/english-interview-gym/releases) 下载对应平台**最新版**的包（压缩包文件名带版本号，认准最新）：
 
 | 平台 | 文件 | 怎么打开 |
 |---|---|---|
-| **Windows 10 / 11** | [`EnglishInterviewGym-v0.16.4-win64.zip`](https://github.com/KumquatYZ/english-interview-gym/releases/download/v0.16.4/EnglishInterviewGym-v0.16.4-win64.zip) | 解压 → 双击 `EnglishInterviewGym.exe` → 打开「英语面试健身房」**独立应用窗口**（无命令行黑框） |
-| **macOS（Apple 芯片）** | [`EnglishInterviewGym-v0.16.4-macos.zip`](https://github.com/KumquatYZ/english-interview-gym/releases/download/v0.16.4/EnglishInterviewGym-v0.16.4-macos.zip) | 解压 → 双击「启动.command」（首次被系统拦截：右键 →「打开」） |
+| **Windows 10 / 11** | [`EnglishInterviewGym-v0.16.4-win64.zip`](https://github.com/Chemwzd/english-interview-gym/releases/download/v0.16.4/EnglishInterviewGym-v0.16.4-win64.zip) | 解压 → 双击 `EnglishInterviewGym.exe` → 打开「英语面试健身房」**独立应用窗口**（无命令行黑框） |
+| **macOS（Apple 芯片）** | [`EnglishInterviewGym-v0.16.4-macos.zip`](https://github.com/Chemwzd/english-interview-gym/releases/download/v0.16.4/EnglishInterviewGym-v0.16.4-macos.zip) | 解压 → 双击「启动.command」（首次被系统拦截：右键 →「打开」） |
 
-> 📦 每个压缩包的**文件名都带版本号**（如 `…-v0.16.4-win64.zip`），一眼就能辨别新旧；全部历史版本都在 [Releases 页](https://github.com/KumquatYZ/english-interview-gym/releases)。
+> 📦 每个压缩包的**文件名都带版本号**（如 `…-v0.16.4-win64.zip`），一眼就能辨别新旧；全部历史版本都在 [Releases 页](https://github.com/Chemwzd/english-interview-gym/releases)。
 
 都是一次性绿色便携版：不装 Python、不碰命令行；**所有内容（程序、API Key、练习记录、日志、缓存）都存在程序文件夹内**——删掉文件夹 = 完全卸载，不会向 C 盘用户目录写入任何数据。
 
@@ -132,7 +132,7 @@
 **环境要求**：macOS（Apple Silicon 体验最佳）+ Python 3.12 + `ffmpeg`（`brew install ffmpeg`）+ 一个 API Key（自备，任何 OpenAI 兼容服务均可）。
 
 ```bash
-git clone https://github.com/KumquatYZ/english-interview-gym.git
+git clone https://github.com/Chemwzd/english-interview-gym.git
 cd english-interview-gym
 python3 -m venv .venv            # 装了 uv 也可以：uv venv .venv --python 3.12
 .venv/bin/pip install -r app/requirements.txt
